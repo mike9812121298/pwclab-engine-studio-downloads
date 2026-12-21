@@ -1,13 +1,10 @@
-# Engine Studio beta
+# PWC LAB Engine Studio
 
-[Download Engine Studio beta 279 for Windows x64](https://github.com/mike9812121298/pwclab-engine-studio-downloads/releases/tag/beta-1.0.53-test.279)
+[Download Engine Studio for Windows x64](https://github.com/mike9812121298/pwclab-engine-studio-downloads/releases/download/studio-516/PWC-LAB-Engine-Studio-516-Windows-x64.exe)
 
-Open the download page and select **Engine-Studio-Beta-279-Windows-x64.exe** under Assets. The signed Windows publisher is **GT40MARINE**. Version: **1.0.53-test.279**.
+Close Engine Studio before running the installer. Check that Windows lists **GT40MARINE** as the publisher, then open Studio and sign in or create an account.
 
-Ask GT40 Marine for an invitation code. Each invitation activates one PC. The **72-hour trial starts at successful activation**, so downloading does not start the timer. GT40 Marine can extend a tester's trial.
+[View supported features, pricing and setup](https://gt40marine.com/engine-studio) · [Release notes and file checksum](https://github.com/mike9812121298/pwclab-engine-studio-downloads/releases/tag/studio-516)
 
-Key programming, diagnostics and service are available for supported vehicles with the required diagnostic interface and vehicle setup. **Only new ECU flashing is unavailable in this beta.** Internet is required to start protected operations. You can still view and export saved records and use recovery tools for unfinished operations.
+Questions? Contact mike@gt40marine.com.
 
-Read **BETA-TESTER-INSTRUCTIONS.md** on the download page for activation, feedback and extensions.
-
-Questions: mike@gt40marine.com
